@@ -1,6 +1,9 @@
 # GSE27830 - KEGG Legacy pre-ranked GSEA
 # Final reproducible analysis
 # Run with working directory set to the project root.
+# KEGG gene-set definitions and the saved GSEA object are generated locally.
+# Do not commit or redistribute these two files without appropriate permission.
+# The saved object is required by 16_KEGG_Enrichment_Plots.R.
 
 project_dir <- "."
 input_rds <- file.path(project_dir, "results", "GSEA", "GSE27830_GSEA_geneList_t.rds")
