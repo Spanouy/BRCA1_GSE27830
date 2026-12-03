@@ -37,10 +37,10 @@ The `results/` directory contains the following analysis components:
 - `qc/`: Quality control and sample flagging results.
 - `metadata/`: GEO metadata verification and batch assessment.
 - `DEG/`: Probe-level and gene-level differential expression results.
-- `GSEA/`: Hallmark, KEGG, and GO enrichment results, ranked gene lists, gene set definitions, and saved GSEA objects.
+- `GSEA/`: Hallmark, KEGG, and GO enrichment results, ranked gene lists, selected gene set definitions, and selected saved GSEA objects.
 - `PPI/`: STRING network data, Cytoscape session, and hub gene rankings.
 - `ROC/`: ROC analysis results and representative probe information.
-- `Survival/`: Sample-level survival data exports and statistical results.
+- `Survival/`: Statistical results of survival analysis.
 - `sensitivity/`: Differential expression sensitivity analysis results.
 
 ## Analytical Workflow
@@ -86,7 +86,7 @@ The following collections were analyzed:
 
 Statistical significance was defined as FDR < 0.05.
 
-Gene set definitions, ranked gene lists, enrichment results, and saved GSEA objects are provided in the repository.
+Ranked gene lists, enrichment results, and selected gene set definitions and GSEA objects are provided. The KEGG Legacy TERM2GENE file and saved KEGG GSEA object are excluded from the current repository snapshot because redistribution permissions have not been confirmed. Both can be regenerated using `scripts/13_KEGG_GSEA.R` with MSigDB 2025.1.Hs and msigdbr 25.1.1, subject to the applicable source terms. Run this script before `16_KEGG_Enrichment_Plots.R`.
 
 ### 4. Protein–Protein Interaction Network and Hub Gene Identification
 
@@ -214,7 +214,7 @@ The recommended execution order is:
 
 PPI network construction and hub gene identification involve external software and graphical interfaces. These procedures are documented separately and should be completed before downstream hub gene analyses when reproducing the entire workflow from scratch.
 
-The local survival analysis requires the sample-level exports obtained from Kaplan–Meier Plotter.
+The local survival analysis requires ten sample-level TXT exports from Kaplan–Meier Plotter. These files are excluded from the current repository snapshot because redistribution permissions have not been confirmed. Obtain the exports directly from Kaplan–Meier Plotter using the settings documented in `scripts/Survival_Analysis_README.md` and place them in the input directory required by `scripts/19_Survival_OS_FDR_Analysis.R` before running that script. The statistical results are retained. Exact reproduction may depend on the availability of the original source data and database version.
 
 Existing output files with identical filenames may be overwritten when scripts are executed. A separate working copy is recommended when reproducing the analyses.
 
@@ -235,3 +235,6 @@ The original microarray data are publicly available through the NCBI Gene Expres
 The analysis scripts, processed data, selected statistical results, and figures supporting the findings of this study are provided in this repository.
 
 Additional analysis-specific documentation is available in the `scripts/` directory.
+
+
+Third-party resources remain subject to their respective terms of use. See the [MSigDB license terms](https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp) and [Kaplan–Meier Plotter](https://kmplot.com/analysis/). Exclusion of selected files from the current snapshot does not imply removal from earlier repository history or archived releases.
