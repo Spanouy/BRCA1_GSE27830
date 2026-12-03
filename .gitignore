@@ -1,0 +1,15 @@
+# KEGG files retained for local use only
+/results/GSEA/KEGG_Legacy_TERM2GENE.csv
+/results/GSEA/KEGG_GSEA_Object.rds
+
+# KM Plotter sample-level data exports
+/results/[Ss]urvival/BUB1.txt
+/results/[Ss]urvival/CCNA2.txt
+/results/[Ss]urvival/CENPA.txt
+/results/[Ss]urvival/CENPE.txt
+/results/[Ss]urvival/CEP55.txt
+/results/[Ss]urvival/DLGAP5.txt
+/results/[Ss]urvival/KIF2C.txt
+/results/[Ss]urvival/KIF20A.txt
+/results/[Ss]urvival/NCAPG.txt
+/results/[Ss]urvival/NUF2.txt
